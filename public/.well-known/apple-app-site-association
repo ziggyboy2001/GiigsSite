@@ -7,5 +7,8 @@
         "paths": ["/events/*"]
       }
     ]
+  },
+  "webcredentials": {
+    "apps": ["RNJ66X94WK.com.brentpurks.Gigs"]
   }
 }
